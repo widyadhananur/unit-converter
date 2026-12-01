@@ -1,0 +1,90 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'inter', sans-serif; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.converter {
+    width: 330px;
+    background: #f4f4f4;
+    border: rgb(223, 215, 215) 1px solid;
+}
+
+.input {
+  background: #6c3fff;
+  color: #fff;
+  text-align: center;
+  padding: 28px 20px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+}
+
+.input h1 {
+  font-size: 18px;
+  font-weight: 800;
+}
+
+#num-el {
+  width: 70px;
+  height: 50px;
+  background: transparent;
+  border: 1px solid rgba(255, 255, 255, 0.5);
+  color: #fff;
+  font-size: 34px;
+  font-weight: 800;
+  text-align: center;
+  outline: none;
+}
+
+#num-el::-webkit-inner-spin-button,
+#num-el::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+}
+
+#num-el::placeholder {
+  color: rgba(255, 255, 255, 0.5);
+}
+
+#convert-btn {
+  background: #fff;
+  border: none;
+  border-radius: 4px;
+  padding: 8px 20px;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.results {
+  padding: 22px 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.card {
+  background: #fff;
+  text-align: center;
+  padding: 16px 10px;
+}
+
+.card h2 {
+  font-size: 14px;
+  font-weight: 600;
+  color: #5a4e7c;
+  margin-bottom: 8px;
+}
+
+.card p {
+  font-size: 10px;
+  color: #6b6b6b;
+}
